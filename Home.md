@@ -18,3 +18,5 @@ if the page name has spaces, replace them with ```-```.
 
 what ```../wiki```? When you save, the page is saved at ```https://.../wiki/<Name-Of-Page>``` so you need to specify " go back one page before wiki " (..) " add the wiki tag " (/wiki) " then add the <Name-Of-Page>"
 
+See example above. 
+
