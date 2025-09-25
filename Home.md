@@ -4,6 +4,7 @@ Welcome to the IntegraPay wiki!
 
 ## Documentation  
 - [OpenAPI documentation](../wiki/OpenAPI-documentation)
+- [Auto‐Generate Backend HTTP Calls from OpenAPI](../wiki/Auto‐Generate-Backend-HTTP-Calls-from-OpenAPI)
 
 
 
