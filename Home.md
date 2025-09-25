@@ -1,6 +1,9 @@
 Welcome to the IntegraPay wiki!
 
 <br>
+## Database
+- [Database Migration Flyway](../wiki/Database-Migration-Flyway)
+
 
 ## Documentation  
 - [OpenAPI documentation](../wiki/OpenAPI-documentation)
