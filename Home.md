@@ -2,6 +2,10 @@ Welcome to the IntegraPay wiki!
 
 <br>
 
+## Internationalization
+- [Internationalization support](../wiki/Internationalization-support)
+
+
 ## Database
 - [Database Migration Flyway](../wiki/Database-Migration-Flyway)
 
