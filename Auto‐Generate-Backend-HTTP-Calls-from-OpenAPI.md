@@ -1,6 +1,11 @@
 ## OpenAPI Generator
 * generates *clients*, servers, and documentation from OpenAPI 2.0/3.x documents
 
+### Prerequisites:
+To generate the frontend API client successfully:
+1. Start the backend locally: this ensures the OpenAPI spec can be accessed.
+2. Confirm that `http://localhost:8080/v3/api-docs` returns a valid JSON document.
+
 ## How to Generate API Client
 
 1. Ensure openapi-generator-cli is installed 
